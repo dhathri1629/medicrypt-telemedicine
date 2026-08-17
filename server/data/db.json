@@ -1,0 +1,212 @@
+{
+  "users": [
+    {
+      "id": "usr_pat_8829",
+      "name": "Asha Patel",
+      "role": "Patient",
+      "email": "asha.patel@healthmail.org",
+      "bloodGroup": "B+",
+      "age": 28,
+      "dob": "1998-04-12",
+      "publicKeyFingerprint": "B4:8F:C2:91:0A:73:9E:D4:66:31:18:FC:49:EE:20:9A"
+    },
+    {
+      "id": "usr_doc_4011",
+      "name": "Dr. Sarah Vance, MD",
+      "role": "Doctor",
+      "email": "s.vance@stanfordhealth.med",
+      "hospital": "MediCrypt University Medical Center",
+      "publicKeyFingerprint": "8E:44:D1:60:FE:9A:33:02:C7:99:A5:1B:47:82:F0:39"
+    },
+    {
+      "id": "usr_adm_0019",
+      "name": "Marcus Reed, CISSP",
+      "role": "SecOps Administrator",
+      "email": "m.reed.secops@medicrypt.internal",
+      "publicKeyFingerprint": "3C:99:17:F4:B8:2A:01:DF:AA:84:77:E1:92:4B:C8:10"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "RX-2026-23054",
+      "patientName": "Asha Patel",
+      "doctorName": "Dr. Sarah Vance, MD",
+      "doctorLicense": "MED-CAL-883921-A",
+      "doctorPublicKeyFingerprint": "98:40:26:6B:23:34:CF:E3:C3:56:2A:F7:B7:0B:77:07",
+      "dateIssued": "2026-08-17 12:29:41 UTC",
+      "medication": "Propranolol",
+      "dosage": "10mg",
+      "frequency": "Daily",
+      "duration": "90d",
+      "instructions": "Take with food",
+      "pharmacyRoute": "CVS Caremark Secure Gateway (#4091)",
+      "digitalSignature": "cfZmKh6tE7p//9JssnTxmDBkvuypnTjGvSyU2SyvTWlZBs1yLiA3FfJK9TFE5+UiorZS9VSnryM3ODFnbQbYuFLYZH3f4r9s3Hjb5ETb3X5CZCJS9WmTOi5sklmI4pC+H2F4HuZeSgNJuJycmVnJx89SAOSGdajjCm3mTw5aL/p8C/sRQZ0rem8+BlDn4ccUzbPc0iZ5BkUpwjSGoCii51m1YEZyx4f8u/EzOLyWxzMdEduO/8qaYI8JlV9WwEmnZpir8TDmgiBOqGyKkK2uS7yOxoIc+jhLk9C27cCtZGm1lIxFW/rT7qtL2SE7/M5jVM2Y5jMo0ev0P/FIWbCXVZUdZmTaUTjGTEWijbthgIZUMVAnu64wKGf4KbBkfIfBc+obByNUzbh2sqf7CbyIM/tnW9LZ9xXxo9MdMHuA0dpV64whCjlihyQSzgs/bjiFKQ/s356UhRyyTJyjs1vqpj9Xiw4P17NQCZ5OpVeAhHweaBa3MVbIupUisVA89bjptgYosVh/Z/3nDuAcwKIfCVAFlGZZ/u8Y5adTm14QTyXJ5HRiMoRpKyefHqnw9pLBJYfei7J/wEWLBwYdy4VnnqiK2qm9EPjWkBAe1P79WSvWaPDwPbUbQCEY7apBVkjimL2p6gm7VmeHroPsadNFqrwq7mHAsga4TZzRmukV9SA=",
+      "signatureAlgorithm": "RSA-PSS-4096 / SHA-384 (MGF1)",
+      "payloadSha256": "a2e7a52eb77cc03ac7eed5a3991689b1b62f94a7840badf3e22285c57a1854fe",
+      "signatureStatus": "VERIFIED_AUTHENTIC",
+      "tamperDetected": false,
+      "payloadCanonical": "Asha Patel|Propranolol|10mg|Daily|90d|Dr. Sarah Vance, MD"
+    },
+    {
+      "id": "RX-2026-88902",
+      "patientName": "Asha Patel",
+      "doctorName": "Dr. Sarah Vance, MD",
+      "doctorLicense": "MED-CAL-883921-A",
+      "doctorPublicKeyFingerprint": "8E:44:D1:60:FE:9A:33:02:C7:99:A5:1B:47:82:F0:39",
+      "dateIssued": "2026-08-16 11:15 AM PST",
+      "medication": "Propranolol Hydrochloride (Hemangeol)",
+      "dosage": "10 mg",
+      "frequency": "Once Daily in Morning",
+      "duration": "90 Days (with 2 Refills)",
+      "instructions": "Take with food. Monitor resting heart rate. Do not abruptly discontinue.",
+      "pharmacyRoute": "CVS Caremark Secure Gateway (#4091)",
+      "digitalSignature": "MEQCIGv0wV8mJ81f9xRZ5lqH3N2s9K1p0X==[RSA-PSS-4096/SHA-384]",
+      "signatureAlgorithm": "RSA-PSS-4096 / SHA-384 with MGF1 padding",
+      "payloadSha256": "7f9a8820c4391da4091bca772091e8432190840192a830192841029384710293",
+      "signatureStatus": "VERIFIED_AUTHENTIC",
+      "tamperDetected": false
+    },
+    {
+      "id": "RX-2026-81044",
+      "patientName": "Asha Patel",
+      "doctorName": "Dr. Robert Chen, MD",
+      "doctorLicense": "MED-CAL-771902-P",
+      "doctorPublicKeyFingerprint": "41:99:8A:2C:11:00:DF:44:59:71:02:BA:93:CE:14:8F",
+      "dateIssued": "2026-07-28 02:45 PM PST",
+      "medication": "Budesonide / Formoterol Inhaler (Symbicort)",
+      "dosage": "160 mcg / 4.5 mcg",
+      "frequency": "2 Puffs Twice Daily",
+      "duration": "30 Days (1 Inhaler, 3 Refills)",
+      "instructions": "Rinse mouth with warm water after each use.",
+      "pharmacyRoute": "Walgreens Secure Health Node (#1882)",
+      "digitalSignature": "MEYCIQDf88299a01xK991aBcDe48190234a==[ECDSA-P384/SHA-256]",
+      "signatureAlgorithm": "ECDSA-P384 / SHA-256",
+      "payloadSha256": "9012384710293847102938471029384710293847102938471029384710293847",
+      "signatureStatus": "VERIFIED_AUTHENTIC",
+      "tamperDetected": false
+    }
+  ],
+  "records": [
+    {
+      "id": "rec_88390",
+      "name": "Holter_24hr_ECG_Analysis_Report.pdf",
+      "category": "Diagnostic Cardiology",
+      "size": "3.4 MB",
+      "date": "2026-08-15",
+      "uploadedBy": "MediCrypt Lab Services (Dr. Vance)",
+      "encryptionAlgorithm": "AES-256-GCM",
+      "cipherIv": "0x9a4f21bc981274ab9012cd34",
+      "authTag": "0x7e8b91a2fc348120dca58912eb45a1c0",
+      "sha256Hash": "4a6f9821db7c82410a8e32904cba7719ef84120ca5b81201948ba281fc72a912",
+      "status": "Encrypted at Rest & Transit",
+      "summaryText": "Normal sinus rhythm with baseline rate 72 bpm. Maximum HR 128 bpm during morning treadmill test. No sustained ventricular arrhythmias or ST elevation detected."
+    },
+    {
+      "id": "rec_88391",
+      "name": "Comprehensive_Metabolic_Lipid_Panel.pdf",
+      "category": "Lab Report",
+      "size": "1.8 MB",
+      "date": "2026-08-14",
+      "uploadedBy": "Quest Diagnostics Encrypted Gateway",
+      "encryptionAlgorithm": "AES-256-GCM",
+      "cipherIv": "0x12c4819aa432fe871029ba33",
+      "authTag": "0x328901cba47721fd88910243bc12ef90",
+      "sha256Hash": "98e104ca8829bf41098a123fbc770198de341109a823901bcae5430291ba4409",
+      "status": "Encrypted at Rest & Transit",
+      "summaryText": "Total Cholesterol: 178 mg/dL, HDL: 58 mg/dL, LDL: 98 mg/dL, Triglycerides: 110 mg/dL. Fasting glucose: 89 mg/dL. All electrolytes within nominal clinical bounds."
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1,
+      "timestamp": "2026-08-16 10:14:02 UTC",
+      "actor": "Dr. Sarah Vance, MD",
+      "role": "Doctor",
+      "event": "DOCUMENT_UPLOAD",
+      "resource": "Holter_24hr_ECG_Analysis_Report.pdf",
+      "ipAddress": "198.51.100.45",
+      "status": "SUCCESS",
+      "details": "Uploaded AES-256-GCM encrypted cardiology telemetry",
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "currentHash": "7a9d73ee2f0df2dee126fa332392f6f4f53571af84b7bcc4d2ea2a665f95d92e"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-08-16 10:30:15 UTC",
+      "actor": "Asha Patel",
+      "role": "Patient",
+      "event": "CONSULTATION_START",
+      "resource": "Session #cns-2026-901",
+      "ipAddress": "203.0.113.88",
+      "status": "SUCCESS",
+      "details": "Initiated TLS 1.3 mTLS video stream with Dr. Vance",
+      "prevHash": "7a9d73ee2f0df2dee126fa332392f6f4f53571af84b7bcc4d2ea2a665f95d92e",
+      "currentHash": "baf30295d9190cff8e1fefcfa59e323ad401111d786ef51d559861143aae4924"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-08-16 11:15:30 UTC",
+      "actor": "Dr. Sarah Vance, MD",
+      "role": "Doctor",
+      "event": "PRESCRIPTION_DIGITAL_SIGN",
+      "resource": "RX-2026-88902 (Propranolol 10mg)",
+      "ipAddress": "198.51.100.45",
+      "status": "SUCCESS",
+      "details": "RSA-PSS-4096 digital signature affixed & delivered to patient node",
+      "prevHash": "baf30295d9190cff8e1fefcfa59e323ad401111d786ef51d559861143aae4924",
+      "currentHash": "2dfee4887cc89fe20fde55ea72a2c60f824e30e1e552c0c8551d9f479447027d"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-08-16 11:22:40 UTC",
+      "actor": "Asha Patel",
+      "role": "Patient",
+      "event": "RECORD_DECRYPT_VIEW",
+      "resource": "Holter_24hr_ECG_Analysis_Report.pdf",
+      "ipAddress": "203.0.113.88",
+      "status": "SUCCESS",
+      "details": "Client-side ephemeral key decrypted medical report in browser memory",
+      "prevHash": "2dfee4887cc89fe20fde55ea72a2c60f824e30e1e552c0c8551d9f479447027d",
+      "currentHash": "8ff7799986ed600602f17cff153bf7814b9a861167d807820835463c5eb770b7"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-08-16 11:45:00 UTC",
+      "actor": "Marcus Reed, CISSP",
+      "role": "Admin",
+      "event": "POLICY_VERIFICATION",
+      "resource": "RBAC Security Matrix",
+      "ipAddress": "192.0.2.10",
+      "status": "SUCCESS",
+      "details": "Executed cryptographic policy audit: Zero-Knowledge boundary intact",
+      "prevHash": "8ff7799986ed600602f17cff153bf7814b9a861167d807820835463c5eb770b7",
+      "currentHash": "b434b4f26fdaf7d8707ed9b1a761866ab6e0cc2fad6bddd99c3db3b4d7560aa0"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-08-16 12:02:18 UTC",
+      "actor": "Unknown Node (198.51.100.204)",
+      "role": "Unauthenticated",
+      "event": "SECURITY_ALERT_GENERATED",
+      "resource": "Port 8443 mTLS Gateway",
+      "ipAddress": "198.51.100.204",
+      "status": "BLOCKED",
+      "details": "Snort Rule #3019: ARP Spoofing / MITM probe detected & isolated",
+      "prevHash": "b434b4f26fdaf7d8707ed9b1a761866ab6e0cc2fad6bddd99c3db3b4d7560aa0",
+      "currentHash": "d5441effe7b8a51365ea1abc245eb8e53a014643f9e0931ccf674780eaddd313"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-08-17 12:29:41 UTC",
+      "actor": "Dr. Sarah Vance, MD",
+      "role": "Doctor",
+      "event": "PRESCRIPTION_DIGITAL_SIGN",
+      "resource": "RX-2026-23054 (Propranolol)",
+      "ipAddress": "::1",
+      "status": "SUCCESS",
+      "details": "RSA-PSS-4096 digital signature created over digest a2e7a52eb77cc03a...",
+      "prevHash": "d5441effe7b8a51365ea1abc245eb8e53a014643f9e0931ccf674780eaddd313",
+      "currentHash": "b2cf20eca0fe08591eb8e39278a6395ce0e45fd5e013ab6a368abd4d8c342f55"
+    }
+  ]
+}
